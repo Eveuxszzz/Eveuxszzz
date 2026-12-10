@@ -1,4 +1,4 @@
-# 💫 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&pause=1000&color=E11F1F&width=435&lines=About+me%3A)](https://git.io/typing-svg):
+# 💫 About me:
 🎓 I'm a Computer Science Undergraduate<br>
 💻 Currently learning React and Node.js<br>
 
