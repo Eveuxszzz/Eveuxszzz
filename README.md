@@ -1,5 +1,5 @@
 # 💫 About me:
-🎓 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&pause=1000&color=E11F1F&width=435&lines=+I'm+a+Computer+Science+Undergraduate)](https://git.io/typing-svg)<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Grid+Double&pause=1000&color=FFA2A2&width=435&lines=Computer+Science+Undergraduate)](https://git.io/typing-svg)<br>
 💻 Currently learning React and Node.js<br>
 
 # 💻 Tech Stack:
